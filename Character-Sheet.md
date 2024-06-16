@@ -27,6 +27,9 @@ This system supports only two positions:
 - `left`, a column to the left of the Moves section.
 - `top`, at the top of the sheet, directly below Stats.
 
+<details>
+<summary>Example</summary>
+
 ```toml
 [character.attributes.armor]
   type = "Number"
@@ -65,6 +68,8 @@ This system supports only two positions:
   position = "left"
 ```
 
+</details>
+
 ### Playbook Specific Attributes
 You can set an attribute to be displayed only if an actor has the chosen playbook. It accepts either the Playbook's name or its slug.
 
@@ -78,7 +83,10 @@ You can set an attribute to be displayed only if an actor has the chosen playboo
 
 ### Attribute Types
 
-For a full list of attribute types and how to use them, see [TODO LINK Attribute Types]. For reference, the available attribute types in summary are:
+For a full list of attribute types and how to use them, see [TODO LINK Attribute Types]. Here is a list of the available attribute types.
+
+<details>
+<summary>Available Attribute Types</summary>
 
 * **Number** - Attributes that should be numeric values only.
 * **Text** - Plain text values in a single-line text field.
@@ -89,6 +97,8 @@ For a full list of attribute types and how to use them, see [TODO LINK Attribute
 * **Checkbox** - A single checkbox with a label.
 * **ListMany** - Multiple checkboxes with labels that can support any number of them being checked at a given time. In a future version of the system, there will be a "limit" option to specify how many options can be chosen by characters at once. In addition, ListMany can be used to handle conditions if the labels of your options include a number (such as -2) and the `condition = true` property is included in the attribute.
 * **Roll** - A text field along with a button to trigger dice rolls based on its current value. Works best with a supplied `default` value, such as `default = "d10"`
+
+</details>
 
 ## Move Types
 Define the move types that can be used to organize moves in your players' characters. The order you set the Move Types is the order they are displayed.
