@@ -81,6 +81,17 @@ You can set an attribute to be displayed only if an actor has the chosen playboo
   playbook = "The Chosen" # or "the-chosen"
 ```
 
+### Limited Visibility of Attributes
+You can set an attribute to not be displayed to users that have limited ownership of a playbook.
+
+```toml
+[character.attributes.foo]
+  type = "Clock"
+  label = "Foo"
+  position = "top"
+  limited = true
+```
+
 ### Attribute Types
 
 For a full list of attribute types and how to use them, see [TODO LINK Attribute Types]. Here is a list of the available attribute types.
@@ -101,13 +112,11 @@ For a full list of attribute types and how to use them, see [TODO LINK Attribute
 </details>
 
 ## Move Types
-Define the move types that can be used to organize moves in your players' characters. The order you set the Move Types is the order they are displayed.
+Defines the move types that can be used to organize moves in a character's sheet.
 
 A move type can be created as a group to have one of the following properties:
 - `creation`, which adds the move types to the actor when it is created.
 - `playbook`, which adds a field to the Move's sheet to set the playbook that move is from. This is purely visual.
-
-You'll need to create all move types as groups if you want them to be in a specific order where the "simple" one isn't the first.
 
 ```
 # Short Syntax
@@ -128,6 +137,22 @@ You'll need to create all move types as groups if you want them to be in a speci
 ```
 
 ## Equipment Types
+Defines the equipment types that can be used to organize equipment in a character's sheet.
+
+```
+[character.equipmentTypes]
+  gear = "Gear"
+  loot = "Loot"
+```
 
 # Optional Fields
 ## Description
+Adds new description editors to the Description tab. Descriptions can also have the `limited` and `playbook` properties, similar to Attributes.
+
+If no descriptions are set, a default `biography` description will be set.
+
+```
+[character.description.foo]
+  label = "Foo"
+  value = "Lorem ipsum"
+```
