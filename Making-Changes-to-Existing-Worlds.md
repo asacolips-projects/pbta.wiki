@@ -1,8 +1,7 @@
 If you have to make changes to your world's sheet settings after you've already created actors, you can return to the PbtA Sheet Configuration settings and make the changes that you need.
 
 > [!Warning]
-> ### Make a backup first!
-> Making changes to your sheet configuration after there are already actors and items using the configuration is inherently risky. Always make a backup of your world before changing the sheet configuration if you have existing actors and items.
+> **Make a backup first!** Making changes to your sheet configuration after there are already actors and items using the configuration is inherently risky. Always make a backup of your world before changing the sheet configuration if you have existing actors and items.
 
 Most changes should be safe to implement (such as adding new attributes or changing the label of existing attributes), but some changes are more severe and could cause partial data loss on  your actors. Whenever you click the **Save Configuration** button, you will be given a second prompt called **Confirm Changes** that will outline what changes are expected to occur and you'll have three options: Confirm, Confirm + Update, or Cancel.
 
