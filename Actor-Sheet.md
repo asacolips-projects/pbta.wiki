@@ -1,7 +1,20 @@
-A character is an actor meant to be controlled by players. Character sheets are defined under the `[character]` group in your sheet configuration and have 4 required options/groups, and one optional group:
+# Actor Types
+## Characters
+Characters are actors meant to be used by players. They are defined under the `[character]` group in your sheet configuration.
+
+## NPCs
+NPCs are actors meant to be used by GMs. NPCs are defined under the `[npc]` group in your sheet configuration. 
+
+## Custom Actors
+You can define multiple custom actor types. You use the same structure as a Character or NPC, but you use your custom actor type name instead of `character` or `npc` in all of your properties. The default name is `[other]`, but it can be anything.
+
+Any TOML config that isn't defined ***will*** be considered a custom actor.
 
 # Required Fields
 ## Stats
+>[!Note]
+> Stats are not required for NPCs.
+
 Defines the stats used by your player characters. Each stat is written as direct assignment with the short syntax, such as the following:
 
 ```
@@ -16,7 +29,7 @@ Defines the stats used by your player characters. Each stat is written as direct
 > [!Warning]
 > ### Reserved Terms
 > You can't have a stat with a key (name at the left) set as `ask`, `formula` or `prompt`. These keys are used internally by the system.
-> 
+>
 > If you have Stat Tokens enabled, a stat with a key set as `token` will have special behavior.
 
 ## Attributes
@@ -118,7 +131,7 @@ A move type can be created as a group to have one of the following properties:
 - `creation`, which adds the move types to the actor when it is created.
 - `playbook`, which adds a field to the Move's sheet to set the playbook that move is from. This is purely visual.
 
-```
+```toml
 # Short Syntax
 [character.moveTypes]
   basic = "Basic Moves"
@@ -139,20 +152,36 @@ A move type can be created as a group to have one of the following properties:
 ## Equipment Types
 Defines the equipment types that can be used to organize equipment in a character's sheet.
 
-```
+```toml
 [character.equipmentTypes]
   gear = "Gear"
   loot = "Loot"
 ```
 
 # Optional Fields
+## Base Type
+> [!Note]
+> This field is only available to Cusotm Actor Types.
+
+You can choose whether the custom actor will behave like a Character's (support for Stats) or a NPC's.
+
+If a base type isn't set, the actor sheet will be rendered as a Character. Effectively, this configuration is only important to set NPC-like actors.
+
 ## Description
 Adds new description editors to the Description tab. Descriptions can also have the `limited` and `playbook` properties, similar to Attributes.
 
 If no descriptions are set, a default `biography` description will be set.
 
-```
+```toml
 [character.description.foo]
   label = "Foo"
   value = "Lorem ipsum"
+```
+
+## Label
+Replaces the Character/NPC names on places such as the Character Creation dialog. Labels are localized when the TOML is parsed.
+
+```toml
+[character]
+  label = "Protagonist"
 ```
