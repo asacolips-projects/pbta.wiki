@@ -45,7 +45,7 @@ Text area field, used for larger text descriptions.
 
 ```toml
 [character.attributes.look]
-  type = "LongText
+  type = "LongText"
   position = "left"
 ```
 
