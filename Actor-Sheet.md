@@ -165,6 +165,13 @@ You can choose whether the custom actor will behave like a Character's (support 
 
 If a base type isn't set, the actor sheet will be rendered as a Character. Effectively, this configuration is only important to set NPC-like actors.
 
+
+```toml
+[other]
+  label = "Custom Actor Type"
+  baseType = "npc"
+```
+
 ## Description
 Adds new description editors to the Description tab. Descriptions can also have the `limited` and `playbook` properties, similar to Attributes.
 
