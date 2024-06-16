@@ -13,27 +13,7 @@ rollFormula = "2d6"
 ## Roll Results
 Sets the result ranges used for moves and stat rolls. Each range should be a subgroup with `range` and `label` properties.
 
-The `rollResults` option is a group that supports any number of subgroups for various result ranges. This system includes special color-coding for `failure`, `partial`, `success`, and `critical` result ranges, but you can define any number of result ranges that you need. A future version of the system will include an additional setting for custom color-coding.
-
-```toml
-[rollResults.key]
-  range = "6-"
-  label = "Label to Display"
-```
-
-Here's what the parts in that format do:
-
-* `key` - Each group is defined as `[rollResults.key]`, where `key` is a machine-safe version of your group name. Keys should contain letters, numbers, and hyphens only. For example, if your group was for "Partial Success", you could use the key `partial` or `partial-success`
-* `range` - The `range` option lets you specify the dice rolls that should trigger this result. This supports the following notations:
-  * `N-` - You can enter a range such as "6-" to handle all results equal or less than the number in the range.
-  * `N+` - You can enter a range such as "10+" to handle all results equal or greater than the number in the range.
-  * `N1-N2` - You can enter a range such as "7-9" to handle all results within that range, such as 7, 8, and 9.
-  * `false` - If you want to temporarily disable a range without deleting it entirely or commenting it out, you can set the range to `false` to disable it.
-* `label` - The label that's display in chat messages and on the **Move** form when creating new move items.
-
-### Example rollResults
-
-Here's an example of how to configure roll results for standard ranges in most PbtA games, which includes a 4th range for critical successes. To remove critical success, you could delete the 4th option and change the 3rd range to "10+" instead.
+The `rollResults` option is a group that supports any number of subgroups for various result ranges. This system includes special color-coding for `failure`, `partial`, `success`, and `critical` result ranges, but you can define any number of result ranges that you need.
 
 ```toml
 [rollResults]
@@ -50,6 +30,17 @@ Here's an example of how to configure roll results for standard ranges in most P
     range = "13+"
     label = "Critical Success!"
 ```
+
+Here's what the parts in that format do:
+
+* `key` - Each group is defined as `[rollResults.key]`, where `key` is a machine-safe version of your group name. Keys should contain letters, numbers, and hyphens only. For example, if your group was for "Partial Success", you could use the key `partial` or `partial-success`
+* `range` - The `range` option lets you specify the dice rolls that should trigger this result. This supports the following notations:
+  * `N-` - You can enter a range such as "6-" to handle all results equal or less than the number in the range.
+  * `N+` - You can enter a range such as "10+" to handle all results equal or greater than the number in the range.
+  * `N1-N2` - You can enter a range such as "7-9" to handle all results within that range, such as 7, 8, and 9.
+  * `false` - To disable a range without deleting it entirely or commenting it out.
+* `label` - The label that is displayed in chat messages and on the **Move** form when creating new move items.
+
 
 # Optional Fields
 ## Minimum/Maximum Modifier
