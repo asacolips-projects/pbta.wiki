@@ -66,7 +66,6 @@ Numeric resource with both current and max values.
 
 Numeric resource that uses checkboxes to determine the current amount (like **Harm** in _Apocalypse World_). Clocks and XP are completely similar, except for the fact Clocks have checkboxes (square) and XP have Radio buttons (circles).
 
-### Example of clocks with checkboxes:
 
 ```toml
 [character.attributes.harm]
@@ -76,8 +75,6 @@ Numeric resource that uses checkboxes to determine the current amount (like **Ha
   default = 0
   position = "top"
 ```
-
-### Example of clocks with circles:
 
 ```toml
 [character.attributes.improvement]
