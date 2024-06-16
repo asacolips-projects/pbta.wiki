@@ -52,13 +52,6 @@ Here's an example of how to configure roll results for standard ranges in most P
 ```
 
 # Optional Fields
-## Roll Shifting
-Moves in the chat will display two buttons to alter their rolls, increasing or decreasing the roll's result by 1.
-
-```toml
-rollShifting = true
-```
-
 ## Minimum/Maximum Modifier
 If either option is included, roll modifiers will be capped to the input values. For example, if the minMod is set to -1 and the maxMod is set to +3, a roll that's 2d6-3 would be treated as 2d6-1 and a roll that's 2d6+5 would be treated as 2d6+3.
 
@@ -67,6 +60,13 @@ These fields don't depend on each other, there can be a game with a minimum modi
 ```toml
 minMod = -2
 maxMod = 4
+```
+
+## Roll Shifting
+Moves in the chat will display two buttons to alter their rolls, increasing or decreasing the roll's result by 1.
+
+```toml
+rollShifting = true
 ```
 
 ## Stat Clocks
