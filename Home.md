@@ -5,7 +5,7 @@ This guide will help you configure the system so that you can run campaigns in y
 
 ![image (3)](https://github.com/asacolips-projects/pbta/assets/5288872/f0891a82-2b80-4225-b9eb-87faca7fc131)
 
-## Configuring Your World
+# Configuring Your World
 The PbtA system is built so that you can configure your character sheets to have custom stats, attributes, details, moves, and equipment. All characters share the same basic character sheet structure, which needs to be created by the GM using the system's settings.
 
 You can configure your world by going to the gear tab in Foundry's right sidebar, clicking the **Configure Settings** button, and then going to the **System Settings** tab. From there, click the **PbtA Sheet Configuration** button to open up the character sheet editor.
