@@ -16,10 +16,6 @@ The basic syntax of TOML for the sheet configuration uses the following structur
 * `[group]` - Groups can be defined with `[` and `]` around the group name. Groups can also be nested. Indentation of group children is not required, but is recommended for legibility. Nested groups need to include the parent group's prefix and a period, such as `[group.subgroup]`. Sub groups should be machine-safe (similar to variable names).
 
 # Complete Example
-# A Complete Example
-
-Based on the previous sections, here's a complete example of a sheet configuration for the PbtA system.
-
 ```toml
 # Configure Rolls
 rollFormula = "2d6"
