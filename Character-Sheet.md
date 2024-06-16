@@ -91,7 +91,33 @@ For a full list of attribute types and how to use them, see [TODO LINK Attribute
 * **Roll** - A text field along with a button to trigger dice rolls based on its current value. Works best with a supplied `default` value, such as `default = "d10"`
 
 ## Move Types
+Define the move types that can be used to organize moves in your players' characters. The order you set the Move Types is the order they are displayed.
+
+A move type can be created as a group to have one of the following properties:
+- `creation`, which adds the move types to the actor when it is created.
+- `playbook`, which adds a field to the Move's sheet to set the playbook that move is from. This is purely visual.
+
+You'll need to create all move types as groups if you want them to be in a specific order where the "simple" one isn't the first.
+
+```
+# Short Syntax
+[character.moveTypes]
+  basic = "Basic Moves"
+  advanced = "Advanced Moves"
+  class = "Class Moves"
+
+# Long Syntax
+[character.moveTypes.basic]
+  label = "Basic Moves"
+  creation = true
+[character.moveTypes.advanced]
+  label = "Advanced Moves"
+[character.moveTypes.class]
+  label = "Class Moves"
+  playbook = true
+```
 
 ## Equipment Types
 
+# Optional Fields
 ## Description
