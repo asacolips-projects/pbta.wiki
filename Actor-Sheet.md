@@ -27,9 +27,7 @@ Defines the stats used by your player characters. Each stat is written as direct
 ```
 
 > [!Warning]
-> ### Reserved Terms
-> You can't have a stat with a key (name at the left) set as `ask`, `formula` or `prompt`. These keys are used internally by the system.
->
+> **Reserved Terms:** You can't have a stat with a key (name at the left) set as `ask`, `formula` or `prompt`. These keys are used internally by the system.  
 > If you have Stat Tokens enabled, a stat with a key set as `token` will have special behavior.
 
 ## Attributes
@@ -161,7 +159,7 @@ Defines the equipment types that can be used to organize equipment in a characte
 # Optional Fields
 ## Base Type
 > [!Note]
-> This field is only available to Cusotm Actor Types.
+> This field is only available to Custom Actor Types.
 
 You can choose whether the custom actor will behave like a Character's (support for Stats) or a NPC's.
 
