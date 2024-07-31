@@ -7,6 +7,7 @@ All attribute types support the following common properties, which are optional:
 * **description** - Descriptive text below the label and above the input.
 * **default** - The default value of the attribute.
 * **customLabel** - If set to `true`, this will turn the label for the attribute into a text field that can be overridden on each character sheet.
+* **playbook** - Sets if the attribute is playbook-specific. Read more about it on the [Playbooks page](https://github.com/asacolips-projects/pbta/wiki/Playbooks#attributes).
 * **position** - The position where the attribute will be displayed on a sheet.
 
 ## Short Syntax
