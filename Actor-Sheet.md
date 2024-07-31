@@ -82,15 +82,7 @@ This system supports only two positions:
 </details>
 
 ### Playbook Specific Attributes
-You can set an attribute to be displayed only if an actor has the chosen playbook. It accepts either the Playbook's name or its slug.
-
-```toml
-[character.attributes.foo]
-  type = "Clock"
-  label = "Foo"
-  position = "top"
-  playbook = "The Chosen" # or "the-chosen"
-```
+See [Playbooks](https://github.com/asacolips-projects/pbta/wiki/Playbooks#attributes).
 
 ### Limited Visibility of Attributes
 You can set an attribute to not be displayed to users that have limited ownership of a playbook.
