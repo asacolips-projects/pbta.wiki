@@ -4,6 +4,7 @@
 * [Rolls and Results](./Rolls-and-Results)
 * [Actor Sheets](./Actor-Sheet)
   * [Stats](./Stats)
+  * [Playbooks](./Playbooks)
 * [Changing Existing Worlds](./Changing-Existing-Worlds)
 
 # Configuration Reference
