@@ -4,11 +4,40 @@ This is a non-exhaustive list of FoundryVTT modules that provide sheet configs a
 
 ![screenshot](https://gitlab.com/snowbottle/foundryvtt-dungeonb/-/raw/main/distribution/screenshot_1.png)
 
-#### Foundry VTT Page
-https://foundryvtt.com/packages/dungeon-bitches
+**Foundry VTT Page:** https://foundryvtt.com/packages/dungeon-bitches
 
-### Includes material from
+# Fantasy World RPG
 
-- Dungeon Bitches
-- The Wounded, Hungry and Forgotten
-- Death Spiral (deals and moves, with only rules-related text)
+![fantasy_world](https://github.com/user-attachments/assets/9c0a0ac6-440e-4165-a12b-74bb6b6d67a1)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/fwrpg-for-pbta
+
+# Masks
+
+![screenshot](https://raw.githubusercontent.com/philote/masks-newgeneration-unofficial/main/images/screenshots/character-sheet_light.webp)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/masks-newgeneration-unofficial
+
+# Monster of the Week
+
+![monster-of-the-week](https://github.com/user-attachments/assets/27983205-a2f7-429c-8490-96cc7b607f23)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/motw-for-pbta
+
+# Rhapsody of Blood
+
+![screenshot](https://raw.githubusercontent.com/philote/pbta-rhapsodyofblood/main/assets/screenshot.webp)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/pbta-rhapsodyofblood
+
+# Under Hollow Hills
+
+![under-hollow-hills](https://github.com/user-attachments/assets/522b5dcd-1c12-41a8-9f42-28953c06c081)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/under-hollow-hills-for-pbta
+
+# World of Dungeons
+
+![screenshot](https://raw.githubusercontent.com/gonzaPaEst/worldofdungeons/main/styles/img/WoDu-Sheet.webp)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/worldofdungeons
