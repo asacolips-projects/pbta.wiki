@@ -38,9 +38,13 @@ If you want to make an attribute to be exclusive between more than one playbook,
 Item Grants are lists of items that are granted to an actor, either when the playbook is first added or when advancing.
 
 ## Grant Status
-A list's "Grant" status sets if the items will be granted instantly (when the playbook is added to an actor) or when advancing (when a user clicks the Advance button).
+A list's "Grant" status sets how the items will be granted:
 
-If set for when advancing, you can set the earliest "advancement level" the list is displayed and and fine-tune when certain items are available.
+- **Instantly** grants the items when the playbook is added to the actor.
+- **On Advancement** grants the items when advancing the actor.
 
-## Repeatable
-A list with the "Repeatable" checkbox checked will be displayed whenever its actor advances, assuming there are choices available to pick.
+If a list is set for "On Advancement", you can set when it first gets displayed and and fine-tune when certain items are available.
+
+**Repeatable**
+
+A list with the "Repeatable" checkbox checked will be displayed whenever its actor advances, assuming there are choices available to pick. Otherwise, a list is only shown once.
