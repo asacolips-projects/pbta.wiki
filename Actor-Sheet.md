@@ -81,11 +81,11 @@ This system supports only two positions:
 
 </details>
 
-**Playbook Specific Attributes**
+### Playbook Specific Attributes
 
 Read [Playbooks](https://github.com/asacolips-projects/pbta/wiki/Playbooks#attributes).
 
-**Limited Visibility of Attributes**
+### Limited Visibility of Attributes
 
 You can set an attribute to not be displayed to users that have limited ownership of a playbook.
 
@@ -97,7 +97,7 @@ You can set an attribute to not be displayed to users that have limited ownershi
   limited = true
 ```
 
-**Attribute Types**
+### Attribute Types
 
 For a full list of attribute types and how to use them, see the [Attribute Types page](https://github.com/asacolips-projects/pbta/wiki/Attribute-Types). Here is a list of the available attribute types.
 
