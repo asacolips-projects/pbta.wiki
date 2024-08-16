@@ -40,5 +40,5 @@ A list's "Grant" status sets if the items will be granted instantly (when the pl
 
 If set for when advancing, you can set the earliest "advancement level" the list is displayed and and fine-tune when certain items are available.
 
-# Repeatable
+## Repeatable
 A list with the "Repeatable" checkbox checked will be displayed whenever its actor advances, assuming there are choices available to pick.
