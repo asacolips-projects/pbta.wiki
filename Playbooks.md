@@ -4,7 +4,8 @@ The PbtA system supports Playbooks as items, where you can set the starting Attr
 Attributes are all the actor sheet features a Playbook has, which were set up beforehand on the TOML with a `playbook` property set up on its sheet config.
 
 ## Making a Playbook-Specific Attribute
-### Common to All Playbooks
+**Common to All Playbooks**
+
 This will make the attribute to be hidden if the character has no playbook chosen.
 
 ```toml
@@ -12,7 +13,8 @@ This will make the attribute to be hidden if the character has no playbook chose
   playbook = true
 ```
 
-### Playbook-exclusive
+**Playbook-exclusive**
+
 This will make the attribute only show up if the character has the specific playbook.
 
 The value accepts either the playbook's name or its slug, which should be preferred for modules that intend to support Babele localization.
