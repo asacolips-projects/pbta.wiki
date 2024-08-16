@@ -1,4 +1,4 @@
-The PbtA system support several attribute types. Each attribute type has a required **type** property
+The PbtA system supports several attribute types. Each attribute type has a required **type** property
 
 ## Optional Properties
 All attribute types support the following common properties, which are optional:
