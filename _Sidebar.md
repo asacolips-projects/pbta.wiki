@@ -1,7 +1,8 @@
 # [Getting Started](./#getting-started)
 # [Configuring Your System](./#configuring-your-world)
-  * [Rolls, Results and Stats](./Rolls,-Results-and-Stats)
+  * [Rolls and Results](./Rolls-and-Results)
   * [Actor Sheets](./Actor-Sheet)
+    * [Stats](./Stats)
   * [Changing Existing Worlds](./Changing-Existing-Worlds)
 # Configuration Reference
   * [TOML](./TOML)
