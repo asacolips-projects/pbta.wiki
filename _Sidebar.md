@@ -1,6 +1,6 @@
 # My menu
-* [Getting Started][home]
-* [Configuring Your System][config]
+* [Getting Started](./#getting-started)
+* [Configuring Your System](./#configuring-your-world)
   * [Rolls, Results and Stats](./Rolls,-Results-and-Stats)
   * [Actor Sheets](./Actor-Sheet)
   * [Changing Existing Worlds](./Changing-Existing-Worlds)
@@ -10,6 +10,3 @@
   * [Attribute Types](./Attribute-Types)
 * [Sheet Presets](./Sheet-Presets)
 * [Add-On Modules](./Add‐On-Modules)
-
-[home]: .
-[config]: .
