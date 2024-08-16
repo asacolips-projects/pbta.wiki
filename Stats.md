@@ -1,3 +1,6 @@
+> [!Note]
+> Despite being related to actors, all of these fields are meant to be added outside the scope of an actor, just like you'd do for Rolls and Results.
+
 # Optional Fields
 ## Stat Clocks
 Adds a number of pips to stats. It is useful for games such as Apocalypse World: Burned Over.
