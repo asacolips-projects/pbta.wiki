@@ -1,7 +1,7 @@
-# Attributes
-Attributes are all the non-Move features a Playbook has and have already been set up on the . On the PbtA system, you can set an attribute to be displayed only if an actor has a specific playbook.
+The PbtA system supports Playbooks as items, where you can set the starting Attributes of a playbook and its Item Grants, such as Moves and Equipment.
 
-To have an attribute show up under the Attributes tab, the attribute must have a `playbook` property set up on its sheet config.
+# Attributes
+Attributes are all the actor sheet features a Playbook has, which were set up beforehand on the TOML with a `playbook` property set up on its sheet config.
 
 ## Making a Playbook-Specific Attribute
 ### Common to All Playbooks
@@ -31,3 +31,11 @@ If you want to make an attribute to be exclusive between more than one playbook,
 [character.attributes.foo]
   playbook = ["The Angel", "the-bruiser"]
 ```
+
+# Item Grants
+Item Grants are items that are granted, either at when the playbook is first added or when advancing.
+
+## Grant Status
+The list's "Grant" status sets if the items will be granted instantly (when the playbook is added to an actor) or when advancing (when a user clicks the Advance button).
+
+If set for when advancing, you can set the earliest "advancement level" the choices are available and fine-tune when certain items are available.
