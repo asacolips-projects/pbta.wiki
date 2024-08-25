@@ -99,14 +99,12 @@ Single checkbox with label. If using the "default" property on checkboxes, it sh
   position = "top"
 ```
 
-## ListMany
-> [!Note]
-> ListMany does not support the `default` property.
+## Lists
+There are two types of Lists on PbtA: `ListOne`, for single-choice inputs, and `ListMany`, for multiple-choice inputs.
 
-Multiple checkboxes with labels. ListMany does not support the "default" property at this time.
+**Sorting** Lists support have an optional `sort = true` property, which sorts list's options alphabetically. I suggest using this for any list that is already sorted alphabetically but uses localization, since the order can be different based on the language.
 
-### Custom Labels
-You can have an option to have a text input instead of a set label by setting its value to `[Text]`.
+**Custom Labels** You can have an option to have a text input instead of a set label by setting its value to `[Text]`.
 
 ```toml
 [character.attributes.list]
@@ -116,8 +114,7 @@ You can have an option to have a text input instead of a set label by setting it
   ]
 ```
 
-### Multiple Checkboxes per Option
-To enable multiple checkboxes for an option, add `|n` onto the end of the option.
+**Multiple Checkboxes per Option** To enable multiple checkboxes for an option, add `|n` onto the end of the option.
 
 ```toml
 [character.attributes.list]
@@ -127,7 +124,33 @@ To enable multiple checkboxes for an option, add `|n` onto the end of the option
   ]
 ```
 
-### Conditions
+### ListOne
+Multiple radio buttons with labels.
+
+```toml
+[character.attributes.status]
+  type = "ListOne"
+  label = "Status"
+  description = "Character's current status"
+  default = 2 # values are numeric, starting with 0 as the first option
+  options = [
+    "Healthy",
+    "Wounded",
+    "Near Death",
+    "Unconscious",
+    "Dying"
+  ]
+  position = "left"
+```
+
+### ListMany
+
+Multiple checkboxes with labels.
+
+> [!Warning]
+> ListMany does not support the `default` property.
+
+#### Conditions
 ListMany attributes can also be used as conditons. If you set `condition = true` in your attribute, any numeric modifiers in the condition labels will be available as modifiers during move rolls.
 
 ```toml
@@ -144,25 +167,6 @@ ListMany attributes can also be used as conditons. If you set `condition = true`
     "Insecure (-2 to defend)|3",
     "[Text]",
     "[Text]|4"
-  ]
-  position = "left"
-```
-
-## ListOne
-Similar to ListMany, but uses a single-select inputs rather than multi-select checkboxes. Configuration is similar to ListMany, except it doesn't support conditions and does support default values.
-
-```toml
-[character.attributesLeft.status]
-  type = "ListOne"
-  label = "Status"
-  description = "Character's current status"
-  default = 2 # values are numeric, starting with 0 as the first option
-  options = [
-    "Healthy",
-    "Wounded",
-    "Near Death",
-    "Unconscious",
-    "Dying"
   ]
   position = "left"
 ```
