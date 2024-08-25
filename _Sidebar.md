@@ -8,9 +8,10 @@
 * [Changing Existing Worlds](./Changing-Existing-Worlds)
 
 # Configuration Reference
-* [TOML](./TOML)
-* [Stats](./Stats)
 * [Attribute Types](./Attribute-Types)
+* [Stats](./Stats)
+* [Tags](./Tags)
+* [TOML](./TOML)
 
 # [Sheet Presets](./Sheet-Presets)
 List of TOML presets for your games.
