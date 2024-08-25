@@ -13,7 +13,7 @@ This will make the attribute to be hidden if the character has no playbook chose
   playbook = true
 ```
 
-**Playbook-exclusive**
+### Playbook-exclusive
 
 This will make the attribute only show up if the character has the specific playbook.
 
@@ -34,6 +34,9 @@ If you want to make an attribute to be exclusive between more than one playbook,
   playbook = ["The Angel", "the-bruiser"]
 ```
 
+### Skipping Attribute Grants
+Some games or modules might make use of the Attribute Grants in a different way and you can use the global TOML config `skipAttributeGrant = true` to allow that.
+
 # Item Grants
 Item Grants are lists of items that are granted to an actor, either when the playbook is first added or when advancing.
 
@@ -45,6 +48,6 @@ A list's "Grant" status sets how the items will be granted:
 
 If a list is set for "On Advancement", you can set when it first gets displayed and and fine-tune when certain items are available.
 
-**Repeatable**
+### Repeatable Grants
 
 A list with the "Repeatable" checkbox checked will be displayed whenever its actor advances, assuming there are choices available to pick. Otherwise, a list is only shown once.
