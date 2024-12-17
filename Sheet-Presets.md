@@ -38,25 +38,28 @@ statToggle = "Highlight"
     weird = "Weird"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.harm]
+  [character.attributes]
+    [character.attributes.harm]
       type = "Clock"
       label = "Harm"
       max = 6
-    [character.attributesTop.armor]
+      position = "top"
+    [character.attributes.armor]
       type = "Number"
       label = "Armor"
-    [character.attributesTop.hold]
+      position = "top"
+    [character.attributes.hold]
       type = "Resource"
       label = "Hold"
-    [character.attributesTop.xp]
+      position = "top"
+    [character.attributes.xp]
       type = "Xp"
       label = "Xp"
       max = 5
+      position = "top"
 
   # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesLeft.harmConditions]
+    [character.attributes.harmConditions]
       type = "ListMany"
       label = "Harm Conditions"
       options = [
@@ -66,18 +69,23 @@ statToggle = "Highlight"
         "Disfigured (-1HOT)",
         "Broken (-1SHARP)"
       ]
-    [character.attributesLeft.improvement]
+      position = "left"
+    [character.attributes.improvement]
       type = "LongText"
       label = "Improvement"
-    [character.attributesLeft.hx]
+      position = "left"
+    [character.attributes.hx]
       type = "LongText"
       label = "HX"
-    [character.attributesLeft.look]
+      position = "left"
+    [character.attributes.look]
       type = "LongText"
       label = "Look"
-    [character.attributesLeft.special]
+      position = "left"
+    [character.attributes.special]
       type = "LongText"
       label = "Playbook Special"
+      position = "left"
 
   # Define groups for moves.
   [character.moveTypes]
@@ -96,24 +104,27 @@ statToggle = "Highlight"
 # Define stats.
 [npc]
   # Define attributes.
-  [npc.attributesTop]
-    [npc.attributesTop.harm]
+  [npc.attributes]
+    [npc.attributes.harm]
       type = "Resource"
       label = "Harm"
-    [npc.attributesTop.gender]
+      position = "top"
+    [npc.attributes.gender]
       type = "Text"
       label = "Gender"
-    [npc.attributesTop.age]
+      position = "top"
+    [npc.attributes.age]
       type = "Text"
       label = "Age"
-      
-  [npc.attributesLeft]
-    [npc.attributesLeft.look]
+      position = "top"
+    [npc.attributes.look]
       type = "LongText"
       label = "Look"
-    [npc.attributesLeft.drive]
+      position = "left"
+    [npc.attributes.drive]
       type = "LongText"
       label = "Drive"
+      position = "left"
 
   # Define logical groups for moves.
   [npc.moveTypes]
@@ -161,23 +172,24 @@ statToggle = "Locked"
     mundane = "Mundane"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.heroName]
+  [character.attributes]
+    [character.attributes.heroName]
       type = "Text"
       label = "Hero Name"
-    [character.attributesTop.xp]
+      position = "top"
+    [character.attributes.xp]
       type = "Xp"
       label = "Potential"
       max = 5
-    [character.attributesTop.momentUnlocked]
+      position = "top"
+    [character.attributes.momentUnlocked]
       type = "Checkbox"
       label = "Moment of Truth"
       checkboxLabel = "Unlocked"
       default = false
-
-  # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesLeft.conditions]
+      position = "top"
+    # Define sidebar details.
+    [character.attributes.conditions]
       type = "ListMany"
       label = "Conditions"
       description = "Choose all that apply:"
@@ -189,16 +201,20 @@ statToggle = "Locked"
         "Hopeless (-2 to unleash)",
         "Insecure (-2 to defend)"
       ]
-    [character.attributesLeft.look]
+      position = "left"
+    [character.attributes.look]
       type = "LongText"
       label = "Look"
-    [character.attributesLeft.abilities]
+      position = "left"
+    [character.attributes.abilities]
       type = "LongText"
       label = "Abilities"
-    [character.attributesLeft.influence]
+      position = "left"
+    [character.attributes.influence]
       type = "LongText"
       label = "Influence"
-    [character.attributesLeft.moment]
+      position = "left"
+    [character.attributes.moment]
       type = "LongText"
       label = "Moment of Truth"
 
@@ -217,25 +233,29 @@ statToggle = "Locked"
 # Define stats.
 [npc]
   # Define attributes.
-  [npc.attributesTop]
-    [npc.attributesTop.realName]
+  [npc.attributes]
+    [npc.attributes.realName]
       type = "Text"
       label = "Real Name"
-    [npc.attributesTop.generation]
+      position = "top"
+    [npc.attributes.generation]
       type = "Text"
       label = "Generation"
-    [npc.attributesTop.conditions]
+      position = "top"
+    [npc.attributes.conditions]
       type = "Text"
       label = "Conditions"
-
-  [npc.attributesLeft]
-    [npc.attributesLeft.drive]
+      position = "top"
+    # Define sidebar details.
+    [npc.attributes.drive]
       type = "LongText"
       label = "Drive"
-    [npc.attributesLeft.abilities]
+      position = "left"
+    [npc.attributes.abilities]
       type = "LongText"
       label = "Abilities"
-    [npc.attributesLeft.conditions]
+      position = "left"
+    [npc.attributes.conditions]
       type = "ListMany"
       label = "Conditions"
       description = "Choose all that apply:"
@@ -246,10 +266,13 @@ statToggle = "Locked"
         "Hopeless",
         "Insecure"
       ]
+      position = "left"
 
   # Define logical groups for moves.
   [npc.moveTypes]
     villain = "Villain Moves"
+  [npc.equipmentTypes]
+    gear = "Gear"
 ```
 </details>
 
@@ -297,34 +320,37 @@ rollFormula = "2d6"
     grit = "Grit"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.terms]
-    	type = "Clock"
+  [character.attributes]
+    [character.attributes.terms]
+      type = "Clock"
       label = "Terms"
       max = 4
-    [character.attributesTop.hp]
+      position = "top"
+    [character.attributes.hp]
       type = "Resource"
       label = "HP"
-    [character.attributesTop.armor]
+      position = "top"
+    [character.attributes.armor]
       type = "Number"
       label = "Armor"
-    [character.attributesTop.strain]
+      position = "top"
+    [character.attributes.strain]
       type = "Clock"
       label = "Strain"
       max = 5
-    [character.attributesTop.xp]
+      position = "top"
+    [character.attributes.xp]
       type = "Xp"
       label = "Experience"
       max = 10
-      
-      # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesLeft.creds]
+      position = "top"
+    # Define sidebar details.
+    [character.attributes.creds]
       type = "Number"
       label = "Creds"
-      
-    [character.attributesLeft.load]
-       type = "ListMany"
+      position = "left"
+    [character.attributes.load]
+      type = "ListMany"
       label = "Load"
       options = [
         "Light (1-3)",
@@ -332,10 +358,11 @@ rollFormula = "2d6"
         "Heavy (6)",
         "Encumbered (7-9)"
       ]
- 
-    [character.attributesLeft.look]
+      position = "left"
+    [character.attributes.look]
       type = "LongText"
       label = "Background Skills"
+      position = "left"
 
   # Define groups for moves.
   [character.moveTypes]
@@ -354,31 +381,38 @@ rollFormula = "2d6"
 # Define stats.
 [npc]
   # Define attributes.
-  [npc.attributesTop]
-    [npc.attributesTop.hp]
+  [npc.attributes]
+    [npc.attributes.hp]
       type = "Resource"
       label = "HP"
-    [npc.attributesTop.armor]
+      position = "top"
+    [npc.attributes.armor]
       type = "Number"
       label = "Armor"
-    [npc.attributesTop.damage]
+      position = "top"
+    [npc.attributes.damage]
       type = "Roll"
       label = "Damage"
       default = "d6"
-    [npc.attributesTop.loot]
+      position = "top"
+    [npc.attributes.loot]
       type = "Text"
       label = "Loot"
-  [npc.attributesLeft]
-    [npc.attributesLeft.look]
+      position = "top"
+    [npc.attributes.look]
       type = "LongText"
       label = "Look"
-    [npc.attributesLeft.drive]
+      position = "left"
+    [npc.attributes.drive]
       type = "LongText"
       label = "Drive"
+      position = "left"
       
 # Define logical groups for moves.
   [npc.moveTypes]
     gm = "GM Moves"
+  [npc.equipmentTypes]
+    gear = "Gear"
 ```
 </details>
 
@@ -425,43 +459,46 @@ rollFormula = "2d6"
     cha = "CHA"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.hp]
+  [character.attributes]
+    [character.attributes.hp]
       type = "Resource"
       label = "Hit Points"
-
-    [character.attributesTop.armor]
+      position = "top"
+    [character.attributes.armor]
       type = "Number"
       label = "Armor"
-    [character.attributesTop.damage]
+      position = "top"
+    [character.attributes.damage]
       type = "Roll"
       default = "d4"
-    [character.attributesTop.xp]
+      position = "top"
+    [character.attributes.xp]
       type = "Xp"
       label = "Xp"
       max = 4
 
   # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesLeft.look]
+  [character.attributes]
+    [character.attributes.look]
       type = "LongText"
       label = "Look"
-      
-    [character.attributesLeft.goal]
+      position = "left"
+    [character.attributes.goal]
       type = "LongText"
       label = "Personal Goal"
-      
-          [character.attributesLeft.drive]
+      position = "left"
+    [character.attributes.drive]
       type = "LongText"
       label = "Drives"
-      
-    [character.attributesLeft.memory]
+      position = "left"
+    [character.attributes.memory]
       type = "LongText"
       label = "A Memory that made you"
-      
-    [character.attributesLeft.knowledge]
+      position = "left"
+    [character.attributes.knowledge]
       type = "LongText"
       label = "Area Knowledge"
+      position = "left"
 
   # Define groups for moves.
   [character.moveTypes]
@@ -480,33 +517,40 @@ rollFormula = "2d6"
 # Define stats.
 [npc]
   # Define attributes.
-  [npc.attributesTop]
-    [npc.attributesTop.hp]
+  [npc.attributes]
+    [npc.attributes.hp]
       type = "Resource"
       label = "HP"
-    [npc.attributesTop.armor]
+      position = "top"
+    [npc.attributes.armor]
       type = "Number"
       label = "Armor"
-    [npc.attributesTop.damage]
+      position = "top"
+    [npc.attributes.damage]
       type = "Roll"
       label = "Damage"
       default = "d6"
+      position = "top"
       
-  [npc.attributesLeft]
-    [npc.attributesLeft.traits]
+    [npc.attributes.traits]
       type = "LongText"
       label = "Traits"
-    [npc.attributesLeft.instinct]
+      position = "left"
+    [npc.attributes.instinct]
       type = "LongText"
       label = "Intinct"
+      position = "left"
       
-    [npc.attributesLeft.knacks]
+    [npc.attributes.knacks]
       type = "LongText"
       label = "Knacks"
+      position = "left"
 
   # Define logical groups for moves.
   [npc.moveTypes]
     gm = "GM Moves"
+  [npc.equipmentTypes]
+    gear = "Gear"
 ```
 </details>
 
@@ -549,30 +593,34 @@ rollFormula = "2d6"
     synth = "Synth"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.harm]
+  [character.attributes]
+    [character.attributes.harm]
       type = "Clock"
       label = "Harm"
       max = 6
-    [character.attributesTop.cred]
+      position = "top"
+    [character.attributes.cred]
       type = "Number"
       label = "Cred"
-    [character.attributesTop.xp]
+      position = "top"
+    [character.attributes.xp]
       type = "Xp"
       label = "Xp"
       max = 10
-
-  # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesLeft.links]
+      position = "top"
+    # Define sidebar details.
+    [character.attributes.links]
       type = "LongText"
       label = "Links"
-    [character.attributesLeft.contacts]
+      position = "left"
+    [character.attributes.contacts]
       type = "LongText"
       label = "Contacts"
-    [character.attributesLeft.look]
+      position = "left"
+    [character.attributes.look]
       type = "LongText"
       label = "Look"
+      position = "left"
 
   # Define groups for moves.
   [character.moveTypes]
@@ -589,28 +637,33 @@ rollFormula = "2d6"
 # Define stats.
 [npc]
   # Define attributes.
-  [npc.attributesTop]
-    [npc.attributesTop.harm]
+  [npc.attributes]
+    [npc.attributes.harm]
       type = "Resource"
       label = "Harm"
-    [npc.attributesTop.gender]
+      position = "top"
+    [npc.attributes.gender]
       type = "Text"
       label = "Gender"
-    [npc.attributesTop.age]
+      position = "top"
+    [npc.attributes.age]
       type = "Text"
       label = "Age"
-      
-  [npc.attributesLeft]
-    [npc.attributesLeft.look]
+      position = "top"
+    [npc.attributes.look]
       type = "LongText"
       label = "Look"
-    [npc.attributesLeft.drive]
+      position = "left"
+    [npc.attributes.drive]
       type = "LongText"
       label = "Drive"
+      position = "left"
 
   # Define logical groups for moves.
   [npc.moveTypes]
     mc = "MC Moves"
+  [npc.equipmentTypes]
+    gear = "Gear"
 ```
 </details>
 
@@ -651,50 +704,56 @@ rollFormula = "2d6"
     weird = "Weird"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.harm]
+  [character.attributes]
+    [character.attributes.harm]
       type = "Clock"
       label = "Harm"
       description = "When you reach 4 or more, mark unstable."
       max = 7
-    [character.attributesTop.unstable]
-        type = "Checkbox"
-        label = "Unstable"
-        checkboxLabel = "Unstable Injuries"
-        description = "(Unstable injuries will worsen as time passes)"
-        default = false
-    [character.attributesTop.luck]
+      position = "top"
+    [character.attributes.unstable]
+      type = "Checkbox"
+      label = "Unstable"
+      checkboxLabel = "Unstable Injuries"
+      description = "(Unstable injuries will worsen as time passes)"
+      default = false
+      position = "top"
+    [character.attributes.luck]
       type = "Clock"
       label = "Luck"
       description = "Mark luck to change a roll to 12 or avoid all harm."
       max = 7
       default = 0
-    [character.attributesTop.xp]
+      position = "top"
+    [character.attributes.xp]
       type = "Xp"
       label = "Experience"
       description = "When you roll a miss, or when a move says to, mark Xp."
       max = 5
       default = 0
-
-  # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesLeft.armour]
-        type = "Number"
-        label = "Armour"
-        default = 0
-        description = "Armour reduces harm suffered by the armour rating."
-    [character.attributesLeft.luckspecial]
-        type = "LongText"
-        label = "Luck Special"
-    [character.attributesLeft.look]
-        type = "LongText"
-        label = "Look"
-    [character.attributesLeft.improvements]
-        type = "LongText"
-        label = "Improvements"
-    [character.attributesLeft.advancedimprovements]
-        type = "LongText"
-        label = "Advanced Improvements"
+      position = "top"
+    # Define sidebar details.
+    [character.attributes.armour]
+      type = "Number"
+      label = "Armour"
+      default = 0
+      description = "Armour reduces harm suffered by the armour rating."
+    [character.attributes.luckspecial]
+      type = "LongText"
+      label = "Luck Special"
+      position = "left"
+    [character.attributes.look]
+      type = "LongText"
+      label = "Look"
+      position = "left"
+    [character.attributes.improvements]
+      type = "LongText"
+      label = "Improvements"
+      position = "left"
+    [character.attributes.advancedimprovements]
+      type = "LongText"
+      label = "Advanced Improvements"
+      position = "left"
     
   # Define groups for moves.
   [character.moveTypes]
@@ -714,44 +773,52 @@ rollFormula = "2d6"
 # Define stats.
 [npc]
   # Define attributes.
-  [npc.attributesTop]
-    [npc.attributesTop.harm]
-        type = "Resource"
-        label = "Harm Capacity"
-    [npc.attributesTop.armour]
-        type = "Number"
-        label = "Armour"
-        default = 0
-    [npc.attributesTop.type]
-        type = "ListMany"
-        label = "NPC Type"
-        options = [
-            "Monster",
-            "Minion",
-            "Bystander",
-            "Location"
-        ]
+  [npc.attributes]
+    [npc.attributes.harm]
+      type = "Resource"
+      label = "Harm Capacity"
+      position = "top"
+    [npc.attributes.armour]
+      type = "Number"
+      label = "Armour"
+      default = 0
+      position = "top"
+    [npc.attributes.type]
+      type = "ListMany"
+      label = "NPC Type"
+      options = [
+        "Monster",
+        "Minion",
+        "Bystander",
+        "Location"
+      ]
+      position = "top"
       
-  [npc.attributesLeft]
-    [npc.attributesLeft.powers]
+    [npc.attributes.powers]
       type = "LongText"
       label = "Drive"
-    [npc.attributesLeft.attacks]
+      position = "left"
+    [npc.attributes.attacks]
       type = "LongText"
       label = "Attacks"
-    [npc.attributesLeft.weakness]
+      position = "left"
+    [npc.attributes.weakness]
       type = "LongText"
       label = "Weakness"
-    [npc.attributesLeft.desc]
+      position = "left"
+    [npc.attributes.desc]
       type = "LongText"
       label = "Description"
-    [npc.attributesLeft.motivation]
+      position = "left"
+    [npc.attributes.motivation]
       type = "LongText"
       label = "Motivation"
-
+      position = "left"
   # Define logical groups for moves.
   [npc.moveTypes]
     custom = "Custom Moves"
+  [npc.equipmentTypes]
+    gear = "Gear"
 ```
 
 # Brindlewood Bay
@@ -794,64 +861,69 @@ rollFormula = "2d6"
     sensitivity = "Sensitivity"
 
   # Define attributes.
-  [character.attributesTop]
-    [character.attributesTop.style]
-        type = "LongText"
-        label = "Style"
-        description = "Pick one or make up your own."
-    [character.attributesTop.cozyactivity]
-        type = "LongText"
-        label = "Cozy Activity"
-        description = "No two Mavens can have the same activity."
-    [character.attributesTop.xp]
-        type = "Xp"
-        label = "XP Track"
-        description = "When you roll a miss, or when a move says to, mark Xp."
-        max = 5
-        default = 0
-
-  # Define sidebar details.
-  [character.attributesLeft]
-    [character.attributesTop.conditions]
-        type = "LongText"
-        label = "Conditions"
-    [character.attributesLeft.endofsession]
-        type = "ListMany"
-        label = "End of Session"
-        description = "The first is always marked. At the beginning of a session, mark two more (three total marked)."
-        options = [
-            "Did the Murder Mavens solve a mystery?",
-            "Did you secretly undermine the authority of a local official?",
-            "Did you share your wisdom with a young person?",
-            "Did you share a memory of a late family member?",
-            "Did you behave like a woman half your age?",
-            "Did you dote on someone?",
-            "Did you show someone that you’ve “still got it?”"
+  [character.attributes]
+    [character.attributes.style]
+      type = "LongText"
+      label = "Style"
+      description = "Pick one or make up your own."
+      position = "top"
+    [character.attributes.cozyactivity]
+      type = "LongText"
+      label = "Cozy Activity"
+      description = "No two Mavens can have the same activity."
+      position = "top"
+    [character.attributes.xp]
+      type = "Xp"
+      label = "XP Track"
+      description = "When you roll a miss, or when a move says to, mark Xp."
+      max = 5
+      default = 0
+      position = "top"
+    # Define sidebar details.
+    [character.attributes.conditions]
+      type = "LongText"
+      label = "Conditions"
+      position = "left"
+    [character.attributes.endofsession]
+      type = "ListMany"
+      label = "End of Session"
+      description = "The first is always marked. At the beginning of a session, mark two more (three total marked)."
+      options = [
+        "Did the Murder Mavens solve a mystery?",
+        "Did you secretly undermine the authority of a local official?",
+        "Did you share your wisdom with a young person?",
+        "Did you share a memory of a late family member?",
+        "Did you behave like a woman half your age?",
+        "Did you dote on someone?",
+        "Did you show someone that you’ve “still got it?”"
         ]
-    [character.attributesLeft.crownqueen]
-        type = "ListMany"
-        label = "Crown of the Queen"
-        description = "When you put on this Crown, mark and narrate any you wish."
-        options = [
-            "A flashback of your fondest memory of your late partner.",
-            "A flashback showing how you were an imperfect sister or daughter.",
-            "A flashback showing how you were an imperfect mother.",
-            "A flashback of your fondest memory with one of your children.",
-            "A scene in the present day showing a private side of you very few get to see.",
-            "A scene in the present day showing a burgeoning romance.",
-            "A scene in the present day showing how you satisfy your physical desires."
-        ]
-    [character.attributesLeft.crownvoid]
-        type = "ListMany"
-        label = "Crown of the Void"
-        description = "When you put on this Crown, mark the first empty box."
-        options = [
-            "A Shadow in the Garden. Hereafter, during cozy vignettes focused on you or Cozy Move scenes involving you, you must also narrate how dark entities subtly reveal themselves in the scene.",
-            "The Chariot. Your Reason modifier is reduced by 1 and your Sensitivity modifier is increased by 1.",
-            "The Pallid Mask. Hereafter, during any intimate conversation with another character, you must make a casual reference to death, dying, the afterlife, or the End of All Things—no matter the subject at-hand.",
-            "The Pomegranate Kernel. You gain the condition “Obsessed with the Void.” It can never be removed.",
-            "The Void. Retire your character in a way that shows how they are lost to the Void. "
-        ]
+      position = "left"
+    [character.attributes.crownqueen]
+      type = "ListMany"
+      label = "Crown of the Queen"
+      description = "When you put on this Crown, mark and narrate any you wish."
+      options = [
+        "A flashback of your fondest memory of your late partner.",
+        "A flashback showing how you were an imperfect sister or daughter.",
+        "A flashback showing how you were an imperfect mother.",
+        "A flashback of your fondest memory with one of your children.",
+        "A scene in the present day showing a private side of you very few get to see.",
+        "A scene in the present day showing a burgeoning romance.",
+        "A scene in the present day showing how you satisfy your physical desires."
+      ]
+      position = "left"
+    [character.attributes.crownvoid]
+      type = "ListMany"
+      label = "Crown of the Void"
+      description = "When you put on this Crown, mark the first empty box."
+      options = [
+        "A Shadow in the Garden. Hereafter, during cozy vignettes focused on you or Cozy Move scenes involving you, you must also narrate how dark entities subtly reveal themselves in the scene.",
+        "The Chariot. Your Reason modifier is reduced by 1 and your Sensitivity modifier is increased by 1.",
+        "The Pallid Mask. Hereafter, during any intimate conversation with another character, you must make a casual reference to death, dying, the afterlife, or the End of All Things—no matter the subject at-hand.",
+        "The Pomegranate Kernel. You gain the condition “Obsessed with the Void.” It can never be removed.",
+        "The Void. Retire your character in a way that shows how they are lost to the Void. "
+      ]
+      position = "left"
     
   # Define groups for moves.
   [character.moveTypes]
@@ -868,19 +940,23 @@ rollFormula = "2d6"
 ########################################
 # Define stats.
 [npc]      
-  [npc.attributesLeft]
-    [npc.attributesLeft.details]
+  [npc.attributes]
+    [npc.attributes.details]
       type = "LongText"
       label = "Descriptive Details"
-    [npc.attributesLeft.personality]
+      position = "left"
+    [npc.attributes.personality]
       type = "LongText"
       label = "Personality or Role"
-    [npc.attributesLeft.quote]
+    [npc.attributes.quote]
       type = "LongText"
       label = "Inspiring Quote"
+      position = "left"
 
   # Define logical groups for moves.
   [npc.moveTypes]
     custom = "Moves"
+  [npc.equipmentTypes]
+    stuff = "Stuff"
 ```
 </details>
