@@ -2,7 +2,7 @@ This is a non-exhaustive list of FoundryVTT modules that provide sheet configs a
 
 # Dungeon Bitches
 
-![screenshot](https://gitlab.com/snowbottle/foundryvtt-dungeonb/-/raw/main/distribution/screenshot_1.png)
+![screenshot](https://gitlab.com/snowbottle/foundryvtt-distribution/-/raw/main/dungeonb/screenshot_1.png)
 
 **Foundry VTT Page:** https://foundryvtt.com/packages/dungeon-bitches
 
