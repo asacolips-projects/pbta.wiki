@@ -1,6 +1,6 @@
 # [Getting Started](./#getting-started)
 
-# [Configuring Your System](./#configuring-your-world)
+# Configuring Your System
 * [Rolls and Results](./Rolls-and-Results)
 * [Actor Sheets](./Actor-Sheet)
   * [Stats](./Stats)
