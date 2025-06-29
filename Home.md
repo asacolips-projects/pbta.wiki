@@ -3,6 +3,8 @@ The **Powered by the Apocalypse** (PbtA) system for Foundry VTT is a generic sys
 
 This guide will help you configure the system so that you can run campaigns in your preferred setup. Generally, you should only have to complete the steps in this guide once when creating a new world.
 
+![pbta-screenshot](https://github.com/user-attachments/assets/b0567bab-ec82-4db6-a475-d1948bb09e0a)
+
 ## How to Use This Guide
 This guide is broken into the following major sections:
 1.  **Configuring Your System** - Describes the basic structure of the sheet configuration and how to write the TOML syntax (similar to .ini files) used to configure it.
