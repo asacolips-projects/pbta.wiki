@@ -1,6 +1,7 @@
 This is a list of presets for specific PbtA games.
 
 # Apocalypse World
+
 This preset is based on the [Apocalypse World](http://apocalypse-world.com/) rules written by D. Vincent Baker and Meguey Baker, published by Lumpley Games.
 
 <details>
@@ -99,7 +100,7 @@ statToggle = "Highlight"
     barter = "Barter"
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
 [npc]
@@ -132,9 +133,11 @@ statToggle = "Highlight"
   [npc.equipmentTypes]
     loot = "Loot"
 ```
+
 </details>
 
 # Masks
+
 This preset is based on the [Masks](https://www.magpiegames.com/masks/) rules written by Brendan Conway and published by Magpie Games. It uses the [Creative Commons 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 
 <details>
@@ -226,9 +229,11 @@ statToggle = "Locked"
     adult = "Adult Moves"
 
   # Define groups for equipment.
+  [character.equipmentTypes]
+      basic = "Gear"
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
 [npc]
@@ -241,10 +246,6 @@ statToggle = "Locked"
     [npc.attributes.generation]
       type = "Text"
       label = "Generation"
-      position = "top"
-    [npc.attributes.conditions]
-      type = "Text"
-      label = "Conditions"
       position = "top"
     # Define sidebar details.
     [npc.attributes.drive]
@@ -274,11 +275,12 @@ statToggle = "Locked"
   [npc.equipmentTypes]
     gear = "Gear"
 ```
+
 </details>
 
 # Rovers
-This preset is based on the Rovers rules written by Catherine Ramen and published by Aviatrix Games. It uses the [Creative Commons 3.0 license](https://creativecommons.org/licenses/by/4.0/).
 
+This preset is based on the Rovers rules written by Catherine Ramen and published by Aviatrix Games. It uses the [Creative Commons 3.0 license](https://creativecommons.org/licenses/by/4.0/).
 
 <details>
 <summary>TOML</summary>
@@ -376,7 +378,7 @@ rollFormula = "2d6"
     load = "No Load"
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
 [npc]
@@ -407,16 +409,18 @@ rollFormula = "2d6"
       type = "LongText"
       label = "Drive"
       position = "left"
-      
+
 # Define logical groups for moves.
   [npc.moveTypes]
     gm = "GM Moves"
   [npc.equipmentTypes]
     gear = "Gear"
 ```
+
 </details>
 
 # One Shot World
+
 [One Shot World](https://yochaigal.itch.io/oneshotworld) is written by Yochai Gal and uses the [Creative Commons 4.0](https://creativecommons.org/licenses/by/4.0/) license.
 
 <details>
@@ -430,7 +434,7 @@ rollFormula = "2d6"
 [statToggle]
   label = "Disability"
   modifier = "-1"
-  
+
 # Define roll result ranges.
 [rollResults]
   [rollResults.failure]
@@ -476,9 +480,7 @@ rollFormula = "2d6"
       type = "Xp"
       label = "Xp"
       max = 4
-
-  # Define sidebar details.
-  [character.attributes]
+    # Define sidebar details.
     [character.attributes.look]
       type = "LongText"
       label = "Look"
@@ -512,7 +514,7 @@ rollFormula = "2d6"
     optional = "Optional Gear"
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
 [npc]
@@ -531,16 +533,16 @@ rollFormula = "2d6"
       label = "Damage"
       default = "d6"
       position = "top"
-      
+
     [npc.attributes.traits]
       type = "LongText"
       label = "Traits"
       position = "left"
     [npc.attributes.instinct]
       type = "LongText"
-      label = "Intinct"
+      label = "Instinct"
       position = "left"
-      
+
     [npc.attributes.knacks]
       type = "LongText"
       label = "Knacks"
@@ -552,9 +554,11 @@ rollFormula = "2d6"
   [npc.equipmentTypes]
     gear = "Gear"
 ```
+
 </details>
 
 # The Sprawl
+
 This preset is based on [The Sprawl](http://www.ardens.org/games/the-sprawl/) rules by Ardens Ludere.
 
 <details>
@@ -632,7 +636,7 @@ rollFormula = "2d6"
     gear = "Gear"
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
 [npc]
@@ -665,9 +669,11 @@ rollFormula = "2d6"
   [npc.equipmentTypes]
     gear = "Gear"
 ```
+
 </details>
 
 # Monster of the Week
+
 This character sheet preset is based on the [Monster of the Week](https://www.evilhat.com/home/monster-of-the-week/) rules written by Michael Sands and published by Evil Hat Productions.
 
 <details>
@@ -738,7 +744,7 @@ rollFormula = "2d6"
       label = "Armour"
       default = 0
       description = "Armour reduces harm suffered by the armour rating."
-    [character.attributes.luckspecial]
+    [character.attributes.luckSpecial]
       type = "LongText"
       label = "Luck Special"
       position = "left"
@@ -750,11 +756,11 @@ rollFormula = "2d6"
       type = "LongText"
       label = "Improvements"
       position = "left"
-    [character.attributes.advancedimprovements]
+    [character.attributes.advancedImprovements]
       type = "LongText"
       label = "Advanced Improvements"
       position = "left"
-    
+
   # Define groups for moves.
   [character.moveTypes]
     basic = "Basic Moves"
@@ -768,7 +774,7 @@ rollFormula = "2d6"
     armour = "Armour"
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
 [npc]
@@ -793,7 +799,7 @@ rollFormula = "2d6"
         "Location"
       ]
       position = "top"
-      
+
     [npc.attributes.powers]
       type = "LongText"
       label = "Drive"
@@ -822,6 +828,7 @@ rollFormula = "2d6"
 ```
 
 # Brindlewood Bay
+
 This character sheet preset is based on the [Brindlewood Bay](https://www.gauntlet-rpg.com/brindlewood-bay.html) RPG by Jason Cordova.
 
 <details>
@@ -867,7 +874,7 @@ rollFormula = "2d6"
       label = "Style"
       description = "Pick one or make up your own."
       position = "top"
-    [character.attributes.cozyactivity]
+    [character.attributes.cozyActivity]
       type = "LongText"
       label = "Cozy Activity"
       description = "No two Mavens can have the same activity."
@@ -884,7 +891,7 @@ rollFormula = "2d6"
       type = "LongText"
       label = "Conditions"
       position = "left"
-    [character.attributes.endofsession]
+    [character.attributes.endOfSession]
       type = "ListMany"
       label = "End of Session"
       description = "The first is always marked. At the beginning of a session, mark two more (three total marked)."
@@ -898,7 +905,7 @@ rollFormula = "2d6"
         "Did you show someone that you’ve “still got it?”"
         ]
       position = "left"
-    [character.attributes.crownqueen]
+    [character.attributes.crownQueen]
       type = "ListMany"
       label = "Crown of the Queen"
       description = "When you put on this Crown, mark and narrate any you wish."
@@ -912,7 +919,7 @@ rollFormula = "2d6"
         "A scene in the present day showing how you satisfy your physical desires."
       ]
       position = "left"
-    [character.attributes.crownvoid]
+    [character.attributes.crownVoid]
       type = "ListMany"
       label = "Crown of the Void"
       description = "When you put on this Crown, mark the first empty box."
@@ -924,7 +931,7 @@ rollFormula = "2d6"
         "The Void. Retire your character in a way that shows how they are lost to the Void. "
       ]
       position = "left"
-    
+
   # Define groups for moves.
   [character.moveTypes]
     basic = "Basic Moves"
@@ -932,14 +939,14 @@ rollFormula = "2d6"
 
   # Define groups for equipment.
   [character.equipmentTypes]
-    cozyplace = "A Cozy Little Place"
-    
+    cozyPlace = "A Cozy Little Place"
+
 
 ########################################
-## NPCS ################################
+## NPCs ################################
 ########################################
 # Define stats.
-[npc]      
+[npc]
   [npc.attributes]
     [npc.attributes.details]
       type = "LongText"
@@ -959,4 +966,5 @@ rollFormula = "2d6"
   [npc.equipmentTypes]
     stuff = "Stuff"
 ```
+
 </details>
