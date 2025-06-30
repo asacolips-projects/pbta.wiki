@@ -13,4 +13,4 @@ This guide is broken into the following major sections:
     - **Making Changes to Existing Worlds** - Gotchas to be aware of when changing the sheet configuration for worlds that already have characters created.
 2.  **Configuration Reference** - Reference pages that describe all of the sheet configuration options in a reference format rather than guided tutorial.
 3.  **Pbta Sheet Presets** - A collection of character and NPC sheet presets for popular PbtA RPGs. Message me at `asacolips#1867` on Discord to submit new presets!
-3.  **Pbta Add-on Modules ** - A collection of modules for popular PbtA RPGs. Message  `asacolips`, `mclemente` or `ephson` in the Foundry Discord [powered-by-the-apocalypse](https://discord.com/channels/170995199584108546/718595975693992017) channel to submit new presets!
+4.  **Pbta Add-on Modules** - A collection of modules for popular PbtA RPGs. Message  `asacolips`, `mclemente` or `ephson` in the Foundry Discord [powered-by-the-apocalypse](https://discord.com/channels/170995199584108546/718595975693992017) channel to submit new presets!
