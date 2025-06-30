@@ -18,6 +18,12 @@ This is a non-exhaustive list of FoundryVTT modules that provide sheet configs a
 
 **Foundry VTT Page:** https://foundryvtt.com/packages/masks-newgeneration-unofficial
 
+# Urban Shadows 2e
+
+![screenshot](https://raw.githubusercontent.com/philote/urban-shadows-pbta/refs/heads/main/assets/screenshot.webp)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/urban-shadows-pbta
+
 # Monster of the Week
 
 ![monster-of-the-week](https://github.com/user-attachments/assets/27983205-a2f7-429c-8490-96cc7b607f23)
@@ -41,3 +47,10 @@ This is a non-exhaustive list of FoundryVTT modules that provide sheet configs a
 ![screenshot](https://raw.githubusercontent.com/gonzaPaEst/worldofdungeons/main/styles/img/WoDu-Sheet.webp)
 
 **Foundry VTT Page:** https://foundryvtt.com/packages/worldofdungeons
+
+
+# Fellowship 2E
+
+![screenshot](https://raw.githubusercontent.com/philote/fellowship-pbta/refs/heads/main/assets/screenshot.webp)
+
+**Foundry VTT Page:** https://foundryvtt.com/packages/fellowship-pbta
