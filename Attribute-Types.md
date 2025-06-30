@@ -8,7 +8,8 @@ All attribute types support the following common properties, which are optional:
 * **default** - The default value of the attribute.
 * **customLabel** - If set to `true`, this will turn the label for the attribute into a text field that can be overridden on each character sheet.
 * **playbook** - Sets if the attribute is playbook-specific. Read more about it on the [Playbooks page](https://github.com/asacolips-projects/pbta/wiki/Playbooks#attributes).
-* **position** - The position where the attribute will be displayed on a sheet.
+* **position** - The position where the attribute will be displayed on a sheet. Valid values: `"top"`, `"left"`, or omit to hide the attribute from the sheet.
+* **limited** - If set to `true`, this attribute will not be visible to users with limited ownership of the actor.
 
 ## Short Syntax
 
@@ -102,6 +103,8 @@ Single checkbox with label. If using the "default" property on checkboxes, it sh
 ## Lists
 There are two types of Lists on PbtA: `ListOne`, for single-choice inputs, and `ListMany`, for multiple-choice inputs.
 
+### List Properties
+
 **Sorting** Lists support have an optional `sort = true` property, which sorts list's options alphabetically. I suggest using this for any list that is already sorted alphabetically but uses localization, since the order can be different based on the language.
 
 **Custom Labels** You can have an option to have a text input instead of a set label by setting its value to `[Text]`.
@@ -124,6 +127,38 @@ There are two types of Lists on PbtA: `ListOne`, for single-choice inputs, and `
   ]
 ```
 
+### Option Formats
+
+Lists support multiple formats for defining options:
+
+#### Array Format
+```toml
+options = ["Option 1", "Option 2", "Option 3"]
+```
+
+#### Object Format
+```toml
+[character.attributes.background.options]
+  soldier = "Soldier"
+  scholar = "Scholar"
+  merchant = "Merchant"
+```
+
+#### Advanced Object Format
+```toml
+[character.attributes.conditions.options]
+  [character.attributes.conditions.options.afraid]
+    label = "Afraid"
+    tooltip = "You take -2 ongoing to engage a threat"
+```
+
+#### Separator Syntax
+Create multiple instances of the same option:
+```toml
+[character.attributes.wounds.options]
+  wounds = "Wounds | 3"     # Creates 3 separate "Wounds" checkboxes
+```
+
 ### ListOne
 Multiple radio buttons with labels.
 
@@ -133,6 +168,7 @@ Multiple radio buttons with labels.
   label = "Status"
   description = "Character's current status"
   default = 2 # values are numeric, starting with 0 as the first option
+  sort = false # Optional: sort options alphabetically
   options = [
     "Healthy",
     "Wounded",
@@ -143,6 +179,19 @@ Multiple radio buttons with labels.
   position = "left"
 ```
 
+#### ListOne with Object Format
+```toml
+[character.attributes.background]
+  type = "ListOne"
+  label = "Background"
+  default = "soldier"  # Use key name for object format
+  
+  [character.attributes.background.options]
+    soldier = "Soldier"
+    scholar = "Scholar"
+    merchant = "Merchant"
+```
+
 ### ListMany
 
 Multiple checkboxes with labels.
@@ -150,8 +199,24 @@ Multiple checkboxes with labels.
 > [!Warning]
 > ListMany does not support the `default` property.
 
+```toml
+[character.attributes.gear]
+  type = "ListMany"
+  label = "Starting Gear"
+  description = "Choose your starting equipment:"
+  sort = true # Optional: sort options alphabetically
+  options = [
+    "Sword",
+    "Shield", 
+    "Leather Armor",
+    "Backpack",
+    "Rope (50 feet)"
+  ]
+  position = "left"
+```
+
 #### Conditions
-ListMany attributes can also be used as conditons. If you set `condition = true` in your attribute, any numeric modifiers in the condition labels will be available as modifiers during move rolls.
+ListMany attributes can also be used as conditions. If you set `condition = true` in your attribute, any numeric modifiers in the condition labels will be available as modifiers during move rolls.
 
 ```toml
 [character.attributes.conditions]
@@ -159,6 +224,7 @@ ListMany attributes can also be used as conditons. If you set `condition = true`
   label = "Conditions"
   description = "Choose all that apply:"
   condition = true
+  sort = false # Don't sort conditions - order matters
   options = [
     "Afraid (-2 to engage)",
     "Angry (-2 to comfort)",
@@ -171,6 +237,15 @@ ListMany attributes can also be used as conditons. If you set `condition = true`
   position = "left"
 ```
 
+#### Playbook Integration
+```toml
+[character.attributes.improvements]
+  type = "ListMany"
+  label = "Improvements"
+  playbook = "fighter"      # Get options from playbook
+  position = "left"
+```
+
 ## Roll
 
 A single text field and a roll button to make a dice roll based on its value.
@@ -180,5 +255,10 @@ A single text field and a roll button to make a dice roll based on its value.
   type = "Roll"
   label = "Damage"
   default = "d10"
+  showResults = true    # Optional: show roll results (default: true)
   position = "left"
 ```
+
+### Roll Properties
+
+* **showResults** - Optional boolean (default: `true`). When `false`, hides the roll results from being displayed.
