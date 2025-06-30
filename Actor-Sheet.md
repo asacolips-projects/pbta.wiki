@@ -6,9 +6,103 @@ Characters are actors meant to be used by players. They are defined under the `[
 NPCs are actors meant to be used by GMs. NPCs are defined under the `[npc]` group in your sheet configuration. 
 
 ## Custom Actors
-You can define multiple custom actor types. You use the same structure as a Character or NPC, but you use your custom actor type name instead of `character` or `npc` in all of your properties. The default name is `[other]`, but it can be anything.
+You can define multiple custom actor types beyond the standard `character` and `npc` types. Custom actors use the same structure as Characters or NPCs, but with your own actor type name.
 
-Any TOML config that isn't defined ***will*** be considered a custom actor.
+### Defining Custom Actor Types
+
+```toml
+# Custom actor type named "vehicle"
+[vehicle]
+  label = "Vehicle"           # Display name
+  baseType = "npc"           # Inherit behavior from npc
+  
+  [vehicle.attributes]
+    [vehicle.attributes.speed]
+      type = "Number"
+      label = "Speed"
+      position = "top"
+    [vehicle.attributes.armor]
+      type = "Number"
+      label = "Armor Plating"
+      position = "top"
+    [vehicle.attributes.condition]
+      type = "LongText"
+      label = "Condition"
+      position = "left"
+  
+  [vehicle.moveTypes]
+    maneuvers = "Maneuvers"
+    systems = "Systems"
+  
+  [vehicle.equipmentTypes]
+    upgrades = "Upgrades"
+    cargo = "Cargo"
+```
+
+### Custom Actor Examples
+
+#### Location Actor Type
+```toml
+[location]
+  label = "Location"
+  baseType = "npc"
+  
+  [location.attributes]
+    [location.attributes.threat]
+      type = "Number"
+      label = "Threat Level"
+      position = "top"
+    [location.attributes.description]
+      type = "LongText"
+      label = "Description"
+      position = "left"
+    [location.attributes.features]
+      type = "ListMany"
+      label = "Features"
+      position = "left"
+      options = [
+        "Hidden", "Dangerous", "Resource Rich",
+        "Inhabited", "Ancient", "Mystical"
+      ]
+  
+  [location.moveTypes]
+    events = "Location Events"
+  
+  [location.equipmentTypes]
+    resources = "Resources"
+```
+
+#### Organization Actor Type
+```toml
+[organization]
+  label = "Organization"
+  baseType = "character"      # Has stats like a character
+  
+  [organization.stats]
+    influence = "Influence"
+    resources = "Resources"
+    secrecy = "Secrecy"
+  
+  [organization.attributes]
+    [organization.attributes.reputation]
+      type = "Number"
+      label = "Reputation"
+      position = "top"
+    [organization.attributes.agenda]
+      type = "LongText"
+      label = "Hidden Agenda"
+      position = "left"
+      limited = true           # Hidden from players
+  
+  [organization.moveTypes]
+    political = "Political Moves"
+    covert = "Covert Operations"
+  
+  [organization.equipmentTypes]
+    assets = "Assets"
+```
+
+Any TOML configuration section that isn't `character` or `npc` will be considered a custom actor type.
 
 # Required Fields
 ## Stats
@@ -172,9 +266,23 @@ Adds new description editors to the Description tab. Descriptions can also have 
 If no descriptions are set, a default `biography` description will be set.
 
 ```toml
-[character.description.foo]
-  label = "Foo"
-  value = "Lorem ipsum"
+[character.description.background]
+  label = "Background"
+  value = "Character's history and origins"
+
+[character.description.goals]
+  label = "Goals & Motivations"
+  value = "What drives this character"
+  
+[character.description.secrets]
+  label = "Secrets"
+  value = "Hidden information"
+  limited = true              # Only visible to owners
+  
+[character.description.class-notes]
+  label = "Class Notes"
+  value = "Playbook-specific information"
+  playbook = true            # Only shows when playbook selected
 ```
 
 ## Label
@@ -183,4 +291,43 @@ Replaces the Character/NPC names on places such as the Character Creation dialog
 ```toml
 [character]
   label = "Protagonist"
+
+[npc]
+  label = "Supporting Character"
+  
+[vehicle]
+  label = "Vehicle"
 ```
+
+## Actor Type Properties
+
+All actor types support these optional properties:
+
+### Label Property
+```toml
+[custom-actor]
+  label = "Display Name"     # Shown in UI instead of config key
+```
+
+### Description Property  
+```toml
+[custom-actor]
+  description = "Detailed description of this actor type"
+```
+
+### Custom Description Fields
+```toml
+[custom-actor.description]
+  field1 = "Description text"
+  field2 = "More description"
+```
+
+### Base Type Inheritance
+```toml
+[custom-actor]
+  baseType = "character"     # Inherit character behavior (has stats)
+  # or
+  baseType = "npc"          # Inherit NPC behavior (no stats by default)
+```
+
+If no `baseType` is specified, custom actors default to character-like behavior.
