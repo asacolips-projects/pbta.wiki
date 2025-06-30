@@ -43,6 +43,7 @@ Here's what the parts in that format do:
 
 
 # Optional Fields
+
 ## Minimum/Maximum Modifier
 If either option is included, roll modifiers will be capped to the input values. For example, if the minMod is set to -1 and the maxMod is set to +3, a roll that's 2d6-3 would be treated as 2d6-1 and a roll that's 2d6+5 would be treated as 2d6+3.
 
@@ -59,3 +60,109 @@ Moves in the chat will display two buttons to alter their rolls, increasing or d
 ```toml
 rollShifting = true
 ```
+
+
+## Skip Attribute Grant
+Prevents automatic granting of playbook attributes during character creation. Useful for modules that handle attribute granting differently.
+
+```toml
+skipAttributeGrant = false
+```
+
+# Advanced Roll Formula Examples
+
+The `rollFormula` field supports various dice notations beyond the standard `"2d6"`:
+
+## Standard PbtA Systems
+```toml
+rollFormula = "2d6"     # Apocalypse World, Dungeon World, etc.
+rollFormula = "2d10"    # Some modern PbtA variants
+rollFormula = "3d6"     # Bell curve distribution
+rollFormula = "1d20"    # For PbtA games adapted to d20 mechanics
+```
+
+## Mixed Dice Systems
+```toml
+rollFormula = "d6+d8"   # Mixed dice (6-sided + 8-sided)
+rollFormula = "d8+d6"   # Order doesn't matter for mixed dice
+```
+
+# Advanced Roll Results Configuration
+
+## Multiple Result Ranges
+You can define as many result ranges as needed for your game:
+
+```toml
+[rollResults]
+  [rollResults.failure]
+    range = "6-"
+    label = "Miss..."
+  [rollResults.partial]
+    range = "7-9"
+    label = "Partial Success"
+  [rollResults.success]
+    range = "10-11"
+    label = "Success!"
+  [rollResults.critical]
+    range = "12+"
+    label = "Critical Success!"
+```
+
+## Color-Coded Result Types
+The system provides special color-coding for these result keys:
+* `failure` - Red styling
+* `partial` - Yellow styling  
+* `success` - Green styling
+* `critical` - Blue styling
+
+Custom result keys will use default styling.
+
+# Roll Range Formats
+
+The `range` property supports several formats:
+
+## Lower Bound (N or less)
+```toml
+range = "6-"     # 6 or lower
+range = "3-"     # 3 or lower
+```
+
+## Upper Bound (N or higher)  
+```toml
+range = "10+"    # 10 or higher
+range = "12+"    # 12 or higher
+```
+
+## Exact Range (N1 through N2)
+```toml
+range = "7-9"    # 7, 8, or 9
+range = "10-12"  # 10, 11, or 12
+range = "2-5"    # 2, 3, 4, or 5
+```
+
+## Single Number
+```toml
+range = "1"      # Exactly 1
+range = "20"     # Exactly 20
+```
+
+# System Integration
+
+## Chat Message Display
+Roll results appear in chat messages with:
+* Color-coded backgrounds based on result type
+* Result label text
+* Roll breakdown showing dice rolled + modifiers
+
+## Move Integration
+When creating Move items:
+* Result ranges appear in dropdown menus
+* Labels are used for move outcome descriptions
+* Custom ranges are automatically included
+
+## Token Integration
+Result ranges work with:
+* Character stat rolls
+* NPC custom rolls
+* Equipment-based rolls
+* Condition modifiers
