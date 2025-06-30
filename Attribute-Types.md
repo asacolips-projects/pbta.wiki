@@ -21,8 +21,9 @@ harm = "Clock"
 ```
 
 ## Number
-
 Basic number input.
+
+<img width="190" alt="Number" src="https://github.com/user-attachments/assets/17622883-bd08-4eb6-aa45-c31bb93f3291" />
 
 ```toml
 [character.attributes.armor]
@@ -35,6 +36,8 @@ Basic number input.
 
 Basic text input.
 
+<img width="195" alt="Text" src="https://github.com/user-attachments/assets/22a1b156-cc3a-47cd-9901-60abc59c1287" />
+
 ```toml
 [character.attributes.nickname]
   type = "Text"
@@ -45,6 +48,8 @@ Basic text input.
 
 Text area field, used for larger text descriptions.
 
+<img width="198" alt="LongText" src="https://github.com/user-attachments/assets/116a46f4-30ff-41e4-82b9-0338b2015720" />
+
 ```toml
 [character.attributes.look]
   type = "LongText"
@@ -54,6 +59,8 @@ Text area field, used for larger text descriptions.
 ## Resource
 
 Numeric resource with both current and max values.
+
+<img width="187" alt="Resource" src="https://github.com/user-attachments/assets/93f2f6c6-2d70-4cd7-aa72-7f556f82cd4d" />
 
 ```toml
 [character.attributes.mana]
@@ -67,6 +74,9 @@ Numeric resource with both current and max values.
 ## Clock/XP
 
 Numeric resource that uses checkboxes to determine the current amount (like **Harm** in _Apocalypse World_). Clocks and XP are completely similar, except for the fact Clocks have checkboxes (square) and XP have Radio buttons (circles).
+
+<img width="190" alt="Clock" src="https://github.com/user-attachments/assets/83fb7021-f02d-42be-90f7-0a314a41f449" />
+<img width="187" alt="Xp" src="https://github.com/user-attachments/assets/f4d75d8b-d372-40c9-baf9-0a38a6b7b68a" />
 
 
 ```toml
@@ -90,6 +100,8 @@ Numeric resource that uses checkboxes to determine the current amount (like **Ha
 ## Checkbox
 
 Single checkbox with label. If using the "default" property on checkboxes, it should be entered as either "true" or "false" (no quote marks).
+
+<img width="195" alt="Checkbox" src="https://github.com/user-attachments/assets/2363510d-a32c-4004-b828-353e45a40f0e" />
 
 ```toml
 [character.attributes.wounded]
