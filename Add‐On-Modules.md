@@ -57,6 +57,6 @@ This is a non-exhaustive list of FoundryVTT modules that provide sheet configs a
 
 # Monsterhearts
 
-<img width="1919" height="1005" alt="376681806-d43653cd-458e-45ad-adec-8e881e51872b" src="https://github.com/user-attachments/assets/22e6d669-8775-402a-b039-16603582c0de" />
+![](https://github.com/user-attachments/assets/22e6d669-8775-402a-b039-16603582c0de)
 
 **Foundry VTT Page:** https://foundryvtt.com/packages/monsterhearts
